@@ -1,4 +1,4 @@
-<img src="https://img-c.udemycdn.com/course/750x422/2666276_8380.jpg" alt="Go Lang banner" width="100%"/>
+<!-- <img src="https://img-c.udemycdn.com/course/750x422/2666276_8380.jpg" alt="Go Lang banner" width="100%"/> -->
 
 <h1 align="center"><img src="https://media.giphy.com/media/hvRJCLFzcasrR4ia7z/giphy.gif" width="35"/> Hi, I'm MD. Shariar Hossain Sun</h1>
 <h3 align="center">Software Engineer · Back-end (Go) · 2+ years building scalable server-side systems</h3>
